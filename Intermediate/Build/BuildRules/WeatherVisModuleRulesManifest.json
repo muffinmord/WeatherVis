@@ -1,0 +1,11 @@
+{
+	"SourceFiles": [
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Source/TemperatureVis/TemperatureVis.Build.cs",
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Plugins/ArcGISMapsSDK/Source/ArcGISMapsSDK/ArcGISMapsSDK.Build.cs",
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Plugins/ArcGISMapsSDK/Source/ArcGISMapsSDKEditor/ArcGISMapsSDKEditor.Build.cs",
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Plugins/ArcGISMapsSDK/Source/ArcGISSamples/ArcGISSamples.Build.cs",
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Source/TemperatureVis.Target.cs",
+		"/home/selina/Documents/Unreal Projects/TemperatureVis/Source/TemperatureVisEditor.Target.cs"
+	],
+	"EngineVersion": "5.8.4"
+}
